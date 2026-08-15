@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activity 3</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #ffe4ec, #f8bbd0);
+            min-height: 100vh;
+            color: #444;
+        }
+
+        nav {
+            background-color: #e91e63;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+        }
+
+        nav h2 {
+            font-size: 24px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            color: #c2185b;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            max-width: 600px;
+            margin: 0 auto 30px;
+            line-height: 1.6;
+        }
+
+        .button {
+            display: inline-block;
+            background-color: #e91e63;
+            color: white;
+            padding: 14px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background-color: #ad1457;
+            transform: scale(1.05);
+        }
+
+        .about {
+            background-color: white;
+            width: 80%;
+            max-width: 900px;
+            margin: 0 auto 60px;
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .about h2 {
+            color: #e91e63;
+            margin-bottom: 15px;
+        }
+
+        .about p {
+            line-height: 1.7;
+        }
+
+        footer {
+            background-color: #c2185b;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <h2>My Activity 3💗</h2>
+
+        <div>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <h1>Welcome to My Pink Website 💕</h1>
+
+        <p>
+            Hello! This is my simple website created using
+            HTML, CSS, and Git.
+        </p>
+
+        <a href="#about" class="button">Learn More</a>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About This Website</h2>
+
+        <p>
+            This website was created as part of Activity #3.
+        </p>
+    </section>
+
+    <footer>
+        <p>Created with 💗 using HTML, CSS, and Git</p>
+    </footer>
+
+</body>
+</html>
